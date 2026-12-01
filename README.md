@@ -1,4 +1,6 @@
-# FluSight Vintage Audit
+<h1 align="center">FluSight Vintage Audit</h1>
+
+<p align="center"><a href="https://limingrui679-design.github.io/flusight-vintage-audit/"><strong>Open the results explorer</strong></a> · <a href="comparisons/README.md">Reference comparison</a> · <a href=".github/workflows/verify.yml">Verification</a></p>
 
 A score can change after a forecast has been issued because the underlying hospital admission count is revised. This project freezes the forecasts available on each reference date, then evaluates the **same** distributions against the first archived count and the count available five weeks after the target week ended.
 
