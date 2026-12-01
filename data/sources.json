@@ -1,0 +1,456 @@
+{
+  "files": {
+    "2025-11-01-FluSight-baseline.csv": {
+      "absent": true,
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/68ee9f802e2d3e3530c877a831c3da4b52359ef1/model-output/FluSight-baseline/2025-11-01-FluSight-baseline.csv"
+    },
+    "2025-11-01-FluSight-ensemble.csv": {
+      "absent": true,
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/68ee9f802e2d3e3530c877a831c3da4b52359ef1/model-output/FluSight-ensemble/2025-11-01-FluSight-ensemble.csv"
+    },
+    "2025-11-01-UMass-AR2.csv": {
+      "absent": true,
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/68ee9f802e2d3e3530c877a831c3da4b52359ef1/model-output/UMass-AR2/2025-11-01-UMass-AR2.csv"
+    },
+    "2025-11-08-FluSight-baseline.csv": {
+      "absent": true,
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/ac8354019fc8674b4d2b1b1daf2341ed0b4bac3a/model-output/FluSight-baseline/2025-11-08-FluSight-baseline.csv"
+    },
+    "2025-11-08-FluSight-ensemble.csv": {
+      "absent": true,
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/ac8354019fc8674b4d2b1b1daf2341ed0b4bac3a/model-output/FluSight-ensemble/2025-11-08-FluSight-ensemble.csv"
+    },
+    "2025-11-08-UMass-AR2.csv": {
+      "absent": true,
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/ac8354019fc8674b4d2b1b1daf2341ed0b4bac3a/model-output/UMass-AR2/2025-11-08-UMass-AR2.csv"
+    },
+    "2025-11-15-FluSight-baseline.csv": {
+      "absent": true,
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/7640f42458db76d9ffc5e4d30372582fe5204234/model-output/FluSight-baseline/2025-11-15-FluSight-baseline.csv"
+    },
+    "2025-11-15-FluSight-ensemble.csv": {
+      "absent": true,
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/7640f42458db76d9ffc5e4d30372582fe5204234/model-output/FluSight-ensemble/2025-11-15-FluSight-ensemble.csv"
+    },
+    "2025-11-15-UMass-AR2.csv": {
+      "absent": true,
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/7640f42458db76d9ffc5e4d30372582fe5204234/model-output/UMass-AR2/2025-11-15-UMass-AR2.csv"
+    },
+    "2025-11-22-FluSight-baseline.csv": {
+      "bytes": 2095667,
+      "sha256": "d81864a0e7fa6986585ba16b53b3cddb7e88d4c0f750004daa3c464aaacd13a3",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/d9cfc462a3bbe0c68c72c15d5686d522c27aa248/model-output/FluSight-baseline/2025-11-22-FluSight-baseline.csv"
+    },
+    "2025-11-22-FluSight-ensemble.csv": {
+      "bytes": 1079439,
+      "sha256": "2d19a10cdd85f831de5a260de0b3d7f148e27924b6d5281fffa759a1d6b798cb",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/d9cfc462a3bbe0c68c72c15d5686d522c27aa248/model-output/FluSight-ensemble/2025-11-22-FluSight-ensemble.csv"
+    },
+    "2025-11-22-UMass-AR2.csv": {
+      "bytes": 356549,
+      "sha256": "1cc97187d16cf054ce0dfcae41cbaf934ba051872bd1150c72da39bb5f472114",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/d9cfc462a3bbe0c68c72c15d5686d522c27aa248/model-output/UMass-AR2/2025-11-22-UMass-AR2.csv"
+    },
+    "2025-11-29-FluSight-baseline.csv": {
+      "bytes": 2101657,
+      "sha256": "04d9522efcbbfe0f2cff56bdcf458f1ffc93b29a13827fc6a98c4852f55bf450",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/f2f44f14f3bd5005942cec479598fc43b545d214/model-output/FluSight-baseline/2025-11-29-FluSight-baseline.csv"
+    },
+    "2025-11-29-FluSight-ensemble.csv": {
+      "bytes": 1072231,
+      "sha256": "3ffeb280862e493e013d233a0d547a63b215fb6646f7d3ee0b9ba46d1e221148",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/f2f44f14f3bd5005942cec479598fc43b545d214/model-output/FluSight-ensemble/2025-11-29-FluSight-ensemble.csv"
+    },
+    "2025-11-29-UMass-AR2.csv": {
+      "bytes": 359296,
+      "sha256": "b133224e1f6f94d69d861104fea6905cc21cb981838487df360cbc29d6a7ea2b",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/f2f44f14f3bd5005942cec479598fc43b545d214/model-output/UMass-AR2/2025-11-29-UMass-AR2.csv"
+    },
+    "2025-12-06-FluSight-baseline.csv": {
+      "bytes": 2108813,
+      "sha256": "d4029db612a28edcdf545d1a071756f0c703c33224779048f6ecffec1e6ca86a",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/2bc4a7231b0b641ed3d11c69a978876955e311b5/model-output/FluSight-baseline/2025-12-06-FluSight-baseline.csv"
+    },
+    "2025-12-06-FluSight-ensemble.csv": {
+      "bytes": 1074040,
+      "sha256": "cd2e2d0e8ea216edc6ca10e3e908f527547f9cccddbc5cf47384ff7a6e5a82c6",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/2bc4a7231b0b641ed3d11c69a978876955e311b5/model-output/FluSight-ensemble/2025-12-06-FluSight-ensemble.csv"
+    },
+    "2025-12-06-UMass-AR2.csv": {
+      "bytes": 361585,
+      "sha256": "0849e07f15e7adb490b82ee3dad64a3992b2e4f1699f25a965b2cc5195b9c3f4",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/2bc4a7231b0b641ed3d11c69a978876955e311b5/model-output/UMass-AR2/2025-12-06-UMass-AR2.csv"
+    },
+    "2025-12-13-FluSight-baseline.csv": {
+      "bytes": 2112577,
+      "sha256": "c53d6efd52c39036979556d39cdb73dc41fd23ef2fbeb4ee20540a666be4ccc5",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/c6c0e04c92ca12cc3efd94fe9de28fb5eb6d091e/model-output/FluSight-baseline/2025-12-13-FluSight-baseline.csv"
+    },
+    "2025-12-13-FluSight-ensemble.csv": {
+      "bytes": 1070826,
+      "sha256": "5906b050dabdbf5398585e3bc1f8395211bc09d685e92be4d50ef640a4e0d874",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/c6c0e04c92ca12cc3efd94fe9de28fb5eb6d091e/model-output/FluSight-ensemble/2025-12-13-FluSight-ensemble.csv"
+    },
+    "2025-12-13-UMass-AR2.csv": {
+      "bytes": 363667,
+      "sha256": "0cc05c56f5d09609409b74516a8377cd5e6839194bc16c5237889348a7dcf318",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/c6c0e04c92ca12cc3efd94fe9de28fb5eb6d091e/model-output/UMass-AR2/2025-12-13-UMass-AR2.csv"
+    },
+    "2025-12-20-FluSight-baseline.csv": {
+      "bytes": 2121772,
+      "sha256": "9bba687a2c3ebb3224e75f4dcf8abd2a3eed6dfb76f5163928212ee4743be672",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/1f753101e20794da36fcc1cf3a600e9db4ad3bad/model-output/FluSight-baseline/2025-12-20-FluSight-baseline.csv"
+    },
+    "2025-12-20-FluSight-ensemble.csv": {
+      "bytes": 1073044,
+      "sha256": "efa7628032de99e259ce3b6aa694c2dc9b1164608f2456a3b02435e51ea0b1e2",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/1f753101e20794da36fcc1cf3a600e9db4ad3bad/model-output/FluSight-ensemble/2025-12-20-FluSight-ensemble.csv"
+    },
+    "2025-12-20-UMass-AR2.csv": {
+      "bytes": 364766,
+      "sha256": "7b17ba5b2703360b361c79148b744cc33946ec0d0438a7ee2324817a4f548aee",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/1f753101e20794da36fcc1cf3a600e9db4ad3bad/model-output/UMass-AR2/2025-12-20-UMass-AR2.csv"
+    },
+    "2025-12-27-FluSight-baseline.csv": {
+      "absent": true,
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/94c31c6a7f499bbd473f1f27f3d3159283b2c9a0/model-output/FluSight-baseline/2025-12-27-FluSight-baseline.csv"
+    },
+    "2025-12-27-FluSight-ensemble.csv": {
+      "absent": true,
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/94c31c6a7f499bbd473f1f27f3d3159283b2c9a0/model-output/FluSight-ensemble/2025-12-27-FluSight-ensemble.csv"
+    },
+    "2025-12-27-UMass-AR2.csv": {
+      "absent": true,
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/94c31c6a7f499bbd473f1f27f3d3159283b2c9a0/model-output/UMass-AR2/2025-12-27-UMass-AR2.csv"
+    },
+    "2026-01-03-FluSight-baseline.csv": {
+      "bytes": 2143236,
+      "sha256": "f038e249142424b11c534f2e0ee3c208bc7817eb7acccf3808812d347919e6c9",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/d2aff5c2677fae466a1265af203c1410d757d699/model-output/FluSight-baseline/2026-01-03-FluSight-baseline.csv"
+    },
+    "2026-01-03-FluSight-ensemble.csv": {
+      "absent": true,
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/d2aff5c2677fae466a1265af203c1410d757d699/model-output/FluSight-ensemble/2026-01-03-FluSight-ensemble.csv"
+    },
+    "2026-01-03-UMass-AR2.csv": {
+      "bytes": 366134,
+      "sha256": "09be729ddb00adc2136e712725ba475c129ce87da151009e6761e6ac2888946a",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/d2aff5c2677fae466a1265af203c1410d757d699/model-output/UMass-AR2/2026-01-03-UMass-AR2.csv"
+    },
+    "2026-01-10-FluSight-baseline.csv": {
+      "bytes": 2148142,
+      "sha256": "2e82f0b281f98b36ea56004468f94488c9600e96a1b7b84bdd982c9f8103fa4e",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/f8f903f80af09346a708f0f8c22622cc6f8cafc6/model-output/FluSight-baseline/2026-01-10-FluSight-baseline.csv"
+    },
+    "2026-01-10-FluSight-ensemble.csv": {
+      "bytes": 1071584,
+      "sha256": "b751a094026c1c1aa5283a52e415087d30b18162cb0b452bc5cd9fb7beb5fb61",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/f8f903f80af09346a708f0f8c22622cc6f8cafc6/model-output/FluSight-ensemble/2026-01-10-FluSight-ensemble.csv"
+    },
+    "2026-01-10-UMass-AR2.csv": {
+      "bytes": 366277,
+      "sha256": "5fb93a16a6507f615762d0b7bba59328570ad27c5b06b848ba36d6231cefe785",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/f8f903f80af09346a708f0f8c22622cc6f8cafc6/model-output/UMass-AR2/2026-01-10-UMass-AR2.csv"
+    },
+    "2026-01-17-FluSight-baseline.csv": {
+      "bytes": 2144037,
+      "sha256": "439226e660c8f64f26d15bda1fd63a81e78c65f40af3b8f32d08f0aaecae22b4",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/49380a50e7920f11c3177d6424f761a095031e6a/model-output/FluSight-baseline/2026-01-17-FluSight-baseline.csv"
+    },
+    "2026-01-17-FluSight-ensemble.csv": {
+      "bytes": 1073718,
+      "sha256": "cd5c92969c026e98dfe970a4e9202c1cf8d1df19b41ad35021100243e7a4637f",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/49380a50e7920f11c3177d6424f761a095031e6a/model-output/FluSight-ensemble/2026-01-17-FluSight-ensemble.csv"
+    },
+    "2026-01-17-UMass-AR2.csv": {
+      "bytes": 367496,
+      "sha256": "71023d7f28c06fb6e3a7f5a85b8ce072147d7ef6ccac3cf08cb5e7791591b418",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/49380a50e7920f11c3177d6424f761a095031e6a/model-output/UMass-AR2/2026-01-17-UMass-AR2.csv"
+    },
+    "2026-01-24-FluSight-baseline.csv": {
+      "bytes": 2137020,
+      "sha256": "3cda588891658e4c50701fe7bee70830c7558c3cb16e3c6febb4bc63231cb1f2",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/60835ad348323b559ab1a225a3f3acc3e63bd293/model-output/FluSight-baseline/2026-01-24-FluSight-baseline.csv"
+    },
+    "2026-01-24-FluSight-ensemble.csv": {
+      "bytes": 1071033,
+      "sha256": "abae020ef585cc757675a9f576bce84af6ded942845bc52425d274a28a7b0735",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/60835ad348323b559ab1a225a3f3acc3e63bd293/model-output/FluSight-ensemble/2026-01-24-FluSight-ensemble.csv"
+    },
+    "2026-01-24-UMass-AR2.csv": {
+      "bytes": 364597,
+      "sha256": "4ba6f2c7ac829e998a5ec222e72f69fba04524830af275136e90b26e0b9bfc4f",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/60835ad348323b559ab1a225a3f3acc3e63bd293/model-output/UMass-AR2/2026-01-24-UMass-AR2.csv"
+    },
+    "2026-01-31-FluSight-baseline.csv": {
+      "bytes": 2133154,
+      "sha256": "ed7d6ffc236c6ffee9dc18eb23ddb3a7f71053712cf509870f6993e66c8f9a50",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/4c6cf35a5404fb308ac63c11c27fb95d2e5dc77b/model-output/FluSight-baseline/2026-01-31-FluSight-baseline.csv"
+    },
+    "2026-01-31-FluSight-ensemble.csv": {
+      "bytes": 1069118,
+      "sha256": "f610ef90c0e67be7adf2d26329143957f0eb6509db337fb3bf8d9b7ab4a2acd9",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/4c6cf35a5404fb308ac63c11c27fb95d2e5dc77b/model-output/FluSight-ensemble/2026-01-31-FluSight-ensemble.csv"
+    },
+    "2026-01-31-UMass-AR2.csv": {
+      "bytes": 363498,
+      "sha256": "41663e6146ea85147e05f5c20bf2cdd368dcba106baefd1a74690fb0055dfbee",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/4c6cf35a5404fb308ac63c11c27fb95d2e5dc77b/model-output/UMass-AR2/2026-01-31-UMass-AR2.csv"
+    },
+    "2026-02-07-FluSight-baseline.csv": {
+      "bytes": 2132788,
+      "sha256": "85f3483f727ab4024ecdde94e1118b484005e06ba2f41ecc44540c30ac6a54ee",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/42f2ff5c6d341d9f223034063b83de7c17f1111d/model-output/FluSight-baseline/2026-02-07-FluSight-baseline.csv"
+    },
+    "2026-02-07-FluSight-ensemble.csv": {
+      "bytes": 1068783,
+      "sha256": "ca9eb0414601063d707009a7f49f414bf3c8570c23a3a92683b293cb38d1c9ed",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/42f2ff5c6d341d9f223034063b83de7c17f1111d/model-output/FluSight-ensemble/2026-02-07-FluSight-ensemble.csv"
+    },
+    "2026-02-07-UMass-AR2.csv": {
+      "bytes": 365518,
+      "sha256": "a208397bdcfbf9c1a345af5a3a08b55b39cca0693e853ab0c20bea5043aeca07",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/42f2ff5c6d341d9f223034063b83de7c17f1111d/model-output/UMass-AR2/2026-02-07-UMass-AR2.csv"
+    },
+    "2026-02-14-FluSight-baseline.csv": {
+      "bytes": 2130669,
+      "sha256": "9685446a2782302246a5b670ce37a8e7b2499a05109905103efe41f2bbe0f090",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/c42e2574bb86af33a76caaf72bab9c9452aa9e78/model-output/FluSight-baseline/2026-02-14-FluSight-baseline.csv"
+    },
+    "2026-02-14-FluSight-ensemble.csv": {
+      "bytes": 1070758,
+      "sha256": "10ce61e9e0151c828dbd92c0ea225157c367a433e7d4eb40f0d167c1c8b1ab00",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/c42e2574bb86af33a76caaf72bab9c9452aa9e78/model-output/FluSight-ensemble/2026-02-14-FluSight-ensemble.csv"
+    },
+    "2026-02-14-UMass-AR2.csv": {
+      "bytes": 365276,
+      "sha256": "9f12da989e36b0ab369c3f18046c142d2775518743651d5eff57890fb0da02eb",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/c42e2574bb86af33a76caaf72bab9c9452aa9e78/model-output/UMass-AR2/2026-02-14-UMass-AR2.csv"
+    },
+    "2026-02-21-FluSight-baseline.csv": {
+      "bytes": 2129545,
+      "sha256": "00c437d77bd5637c79fe800858cf60b1fca58800977ec96e9b52e6fcfccdd68e",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/2235f5420967c52ec7bec4931a5a264ceae44858/model-output/FluSight-baseline/2026-02-21-FluSight-baseline.csv"
+    },
+    "2026-02-21-FluSight-ensemble.csv": {
+      "bytes": 1070008,
+      "sha256": "d79352cb78e501f14e611af678f8eef6cffc391f55ca9c3b2493b229bffb80ac",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/2235f5420967c52ec7bec4931a5a264ceae44858/model-output/FluSight-ensemble/2026-02-21-FluSight-ensemble.csv"
+    },
+    "2026-02-21-UMass-AR2.csv": {
+      "bytes": 364105,
+      "sha256": "e451ac477c3bb9133dfdfb945e1cc66ca757525a4ee20155cf85568c1c64b125",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/2235f5420967c52ec7bec4931a5a264ceae44858/model-output/UMass-AR2/2026-02-21-UMass-AR2.csv"
+    },
+    "2026-02-28-FluSight-baseline.csv": {
+      "bytes": 2129609,
+      "sha256": "df503631d185b65ba802e639a9cd309016a83ec1a090f336b47d1791fe492499",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/f62b16a99ce3e86b2794581539002708bfa2947b/model-output/FluSight-baseline/2026-02-28-FluSight-baseline.csv"
+    },
+    "2026-02-28-FluSight-ensemble.csv": {
+      "bytes": 1069345,
+      "sha256": "dfc25ad8793c3f9aee7b3bacb44cda013281291057b847c4509e8da8a3f9e8bb",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/f62b16a99ce3e86b2794581539002708bfa2947b/model-output/FluSight-ensemble/2026-02-28-FluSight-ensemble.csv"
+    },
+    "2026-02-28-UMass-AR2.csv": {
+      "bytes": 365455,
+      "sha256": "6ef66a6cfbbc1065a041f61141cd5eb262c84cb661e8052e23ac2b111e432a16",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/f62b16a99ce3e86b2794581539002708bfa2947b/model-output/UMass-AR2/2026-02-28-UMass-AR2.csv"
+    },
+    "2026-03-07-FluSight-baseline.csv": {
+      "bytes": 2126040,
+      "sha256": "db312a7978652d828ac43e2b2d40eaf8d5f89414d93bdf7816539efdf4093d18",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/16a50443e9fbb7ff15580f8abeb628107d08b9e2/model-output/FluSight-baseline/2026-03-07-FluSight-baseline.csv"
+    },
+    "2026-03-07-FluSight-ensemble.csv": {
+      "bytes": 1063666,
+      "sha256": "036da39368381a2486800b802c8366bc3e09cbdc0edfdfb073ad38f1f8b2645d",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/16a50443e9fbb7ff15580f8abeb628107d08b9e2/model-output/FluSight-ensemble/2026-03-07-FluSight-ensemble.csv"
+    },
+    "2026-03-07-UMass-AR2.csv": {
+      "bytes": 363861,
+      "sha256": "77f066cb3037e3f79e68e37d3783bc667e47e57b73b6120b5d120e8acade1f0d",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/16a50443e9fbb7ff15580f8abeb628107d08b9e2/model-output/UMass-AR2/2026-03-07-UMass-AR2.csv"
+    },
+    "2026-03-14-FluSight-baseline.csv": {
+      "bytes": 2123781,
+      "sha256": "07e3d5a2b7b2b00d89f2556f39078eb5dcdbdabf4246de054ef8edd559bec117",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/b7261944126e3411d613ef703cb3fe4f1327bd64/model-output/FluSight-baseline/2026-03-14-FluSight-baseline.csv"
+    },
+    "2026-03-14-FluSight-ensemble.csv": {
+      "bytes": 1063180,
+      "sha256": "3e41303eaa87d62cfb56d50fad4b874351e446a37f4be32309a434fee726e3dc",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/b7261944126e3411d613ef703cb3fe4f1327bd64/model-output/FluSight-ensemble/2026-03-14-FluSight-ensemble.csv"
+    },
+    "2026-03-14-UMass-AR2.csv": {
+      "bytes": 364480,
+      "sha256": "eb321a6867609be9e56371e7708a1cb3c19eafaeb5d7fe55690ef7fc3cf1faac",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/b7261944126e3411d613ef703cb3fe4f1327bd64/model-output/UMass-AR2/2026-03-14-UMass-AR2.csv"
+    },
+    "2026-03-21-FluSight-baseline.csv": {
+      "bytes": 2118880,
+      "sha256": "8f1e98d76f334e154bdcde688ffe26540230c5a207552d2c43dbdefec0921bea",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/b023d36c93fd7bdb90224da57255c62500e016ee/model-output/FluSight-baseline/2026-03-21-FluSight-baseline.csv"
+    },
+    "2026-03-21-FluSight-ensemble.csv": {
+      "bytes": 1060171,
+      "sha256": "f7d2fbf4bdc35a40553d64907143936e3fd0a954c085922edddc449b7a537b84",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/b023d36c93fd7bdb90224da57255c62500e016ee/model-output/FluSight-ensemble/2026-03-21-FluSight-ensemble.csv"
+    },
+    "2026-03-21-UMass-AR2.csv": {
+      "bytes": 363293,
+      "sha256": "7ae9ae17d2f5c8a31fdd762929007743a667f53b1f8d6b84ca03d051b31da1da",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/b023d36c93fd7bdb90224da57255c62500e016ee/model-output/UMass-AR2/2026-03-21-UMass-AR2.csv"
+    },
+    "2026-03-28-FluSight-baseline.csv": {
+      "bytes": 2114684,
+      "sha256": "d3e4343fd8d7c1013b02f02e9b38d9859c47fe261479de62b88ba8da9b63f276",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/ffe2af7df89789c5fddcfebc22d435114fb33cfd/model-output/FluSight-baseline/2026-03-28-FluSight-baseline.csv"
+    },
+    "2026-03-28-FluSight-ensemble.csv": {
+      "bytes": 1059173,
+      "sha256": "0689584e8261bff56c3c6741d83f48f2a87763014b5ac007e20e406ea4410abe",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/ffe2af7df89789c5fddcfebc22d435114fb33cfd/model-output/FluSight-ensemble/2026-03-28-FluSight-ensemble.csv"
+    },
+    "2026-03-28-UMass-AR2.csv": {
+      "bytes": 361531,
+      "sha256": "70dcadc0339d1affc5b53e1b224ef09fe1f0fc341a11c1f1ba955fa4655692b8",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/ffe2af7df89789c5fddcfebc22d435114fb33cfd/model-output/UMass-AR2/2026-03-28-UMass-AR2.csv"
+    },
+    "2026-04-04-FluSight-baseline.csv": {
+      "bytes": 2105902,
+      "sha256": "c80a552dbe51284e532d9dd43a58563d9036d7264e2a2cbf05c9b7c194ee8608",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/9a2936f89a7b0622262fc23ab7b7e7814e89d91e/model-output/FluSight-baseline/2026-04-04-FluSight-baseline.csv"
+    },
+    "2026-04-04-FluSight-ensemble.csv": {
+      "bytes": 1055964,
+      "sha256": "a1f6ff7614a3614ad2407c203ef79b8a130264faf9a88f79519380425bd9a0ec",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/9a2936f89a7b0622262fc23ab7b7e7814e89d91e/model-output/FluSight-ensemble/2026-04-04-FluSight-ensemble.csv"
+    },
+    "2026-04-04-UMass-AR2.csv": {
+      "bytes": 353679,
+      "sha256": "123e4658882af703e14ff4df6939ca05b73f17481d419fb66ec1e496c6143540",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/9a2936f89a7b0622262fc23ab7b7e7814e89d91e/model-output/UMass-AR2/2026-04-04-UMass-AR2.csv"
+    },
+    "2026-04-11-FluSight-baseline.csv": {
+      "bytes": 2104678,
+      "sha256": "f1924ee6c4e48619d913c553d41e9a5d911a1fa75cfd970e9cf45026568dea37",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/b1b4195eb718d2069eb2caa6e974f0e9b12af272/model-output/FluSight-baseline/2026-04-11-FluSight-baseline.csv"
+    },
+    "2026-04-11-FluSight-ensemble.csv": {
+      "bytes": 1049432,
+      "sha256": "c37ae23060c6c075c054e75bc01922cfb90b665ba72ae8e4e731f0f198da7ae0",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/b1b4195eb718d2069eb2caa6e974f0e9b12af272/model-output/FluSight-ensemble/2026-04-11-FluSight-ensemble.csv"
+    },
+    "2026-04-11-UMass-AR2.csv": {
+      "bytes": 358046,
+      "sha256": "a10b675bf2cfc12798e261b9d6d5a41cef79a68a4babf7df1d211321da6340fa",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/b1b4195eb718d2069eb2caa6e974f0e9b12af272/model-output/UMass-AR2/2026-04-11-UMass-AR2.csv"
+    },
+    "time-series.csv": {
+      "bytes": 80718902,
+      "sha256": "e41404e76f6b0eaf7522a8116c7e59174ffe6adeccb1619e0ae257082310cb85",
+      "url": "https://raw.githubusercontent.com/cdcepi/FluSight-forecast-hub/0d6fb61fb85ab367882cc6cb37f43c01a93294a3/target-data/time-series.csv"
+    }
+  },
+  "repository": "cdcepi/FluSight-forecast-hub",
+  "target_snapshot": "0d6fb61fb85ab367882cc6cb37f43c01a93294a3",
+  "weekly_snapshots": {
+    "2025-11-01": {
+      "commit_time": "2025-10-31T18:17:23Z",
+      "sha": "68ee9f802e2d3e3530c877a831c3da4b52359ef1"
+    },
+    "2025-11-08": {
+      "commit_time": "2025-11-06T18:44:40Z",
+      "sha": "ac8354019fc8674b4d2b1b1daf2341ed0b4bac3a"
+    },
+    "2025-11-15": {
+      "commit_time": "2025-11-14T18:23:22Z",
+      "sha": "7640f42458db76d9ffc5e4d30372582fe5204234"
+    },
+    "2025-11-22": {
+      "commit_time": "2025-11-20T21:00:26Z",
+      "sha": "d9cfc462a3bbe0c68c72c15d5686d522c27aa248"
+    },
+    "2025-11-29": {
+      "commit_time": "2025-11-28T15:40:39Z",
+      "sha": "f2f44f14f3bd5005942cec479598fc43b545d214"
+    },
+    "2025-12-06": {
+      "commit_time": "2025-12-04T14:35:42Z",
+      "sha": "2bc4a7231b0b641ed3d11c69a978876955e311b5"
+    },
+    "2025-12-13": {
+      "commit_time": "2025-12-13T23:06:11Z",
+      "sha": "c6c0e04c92ca12cc3efd94fe9de28fb5eb6d091e"
+    },
+    "2025-12-20": {
+      "commit_time": "2025-12-19T21:06:13Z",
+      "sha": "1f753101e20794da36fcc1cf3a600e9db4ad3bad"
+    },
+    "2025-12-27": {
+      "commit_time": "2025-12-27T21:51:40Z",
+      "sha": "94c31c6a7f499bbd473f1f27f3d3159283b2c9a0"
+    },
+    "2026-01-03": {
+      "commit_time": "2026-01-03T21:07:17Z",
+      "sha": "d2aff5c2677fae466a1265af203c1410d757d699"
+    },
+    "2026-01-10": {
+      "commit_time": "2026-01-09T22:29:12Z",
+      "sha": "f8f903f80af09346a708f0f8c22622cc6f8cafc6"
+    },
+    "2026-01-17": {
+      "commit_time": "2026-01-16T18:17:33Z",
+      "sha": "49380a50e7920f11c3177d6424f761a095031e6a"
+    },
+    "2026-01-24": {
+      "commit_time": "2026-01-23T20:55:27Z",
+      "sha": "60835ad348323b559ab1a225a3f3acc3e63bd293"
+    },
+    "2026-01-31": {
+      "commit_time": "2026-01-30T19:48:28Z",
+      "sha": "4c6cf35a5404fb308ac63c11c27fb95d2e5dc77b"
+    },
+    "2026-02-07": {
+      "commit_time": "2026-02-06T01:17:38Z",
+      "sha": "42f2ff5c6d341d9f223034063b83de7c17f1111d"
+    },
+    "2026-02-14": {
+      "commit_time": "2026-02-14T00:59:01Z",
+      "sha": "c42e2574bb86af33a76caaf72bab9c9452aa9e78"
+    },
+    "2026-02-21": {
+      "commit_time": "2026-02-20T20:03:18Z",
+      "sha": "2235f5420967c52ec7bec4931a5a264ceae44858"
+    },
+    "2026-02-28": {
+      "commit_time": "2026-02-27T15:26:52Z",
+      "sha": "f62b16a99ce3e86b2794581539002708bfa2947b"
+    },
+    "2026-03-07": {
+      "commit_time": "2026-03-06T21:09:04Z",
+      "sha": "16a50443e9fbb7ff15580f8abeb628107d08b9e2"
+    },
+    "2026-03-14": {
+      "commit_time": "2026-03-13T14:07:30Z",
+      "sha": "b7261944126e3411d613ef703cb3fe4f1327bd64"
+    },
+    "2026-03-21": {
+      "commit_time": "2026-03-20T16:01:28Z",
+      "sha": "b023d36c93fd7bdb90224da57255c62500e016ee"
+    },
+    "2026-03-28": {
+      "commit_time": "2026-03-27T18:03:29Z",
+      "sha": "ffe2af7df89789c5fddcfebc22d435114fb33cfd"
+    },
+    "2026-04-04": {
+      "commit_time": "2026-04-03T12:09:32Z",
+      "sha": "9a2936f89a7b0622262fc23ab7b7e7814e89d91e"
+    },
+    "2026-04-11": {
+      "commit_time": "2026-04-10T19:41:38Z",
+      "sha": "b1b4195eb718d2069eb2caa6e974f0e9b12af272"
+    }
+  }
+}
