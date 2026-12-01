@@ -25,6 +25,9 @@ def check(out):
     q, err = get_forecasts()
     source = json.loads((ROOT / "data/sources.json").read_text())
     assert len(source["weekly_snapshots"]) == len(DATES) and len(source["files"]) == 73
+    from tools.history import resolve
+
+    assert resolve(ROOT / "data/first-parent.csv.gz") == source["weekly_snapshots"]
     for d, commit in source["weekly_snapshots"].items():
         assert len(commit["sha"]) == 40 and commit["commit_time"] <= d + "T23:59:59Z"
         for m in MODELS:

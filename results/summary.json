@@ -1,0 +1,377 @@
+{
+  "case_winner": {
+    "same_winner": 3523,
+    "tie_in_either": 1,
+    "to_baseline": 201,
+    "to_ensemble": 70
+  },
+  "example_largest_score_change": [
+    249.91304347826082,
+    [
+      "2025-12-20",
+      "42",
+      3
+    ],
+    1704,
+    2243,
+    "2026-01-14",
+    "2026-02-11",
+    -444.905652173913,
+    -694.8186956521738
+  ],
+  "exclusions": [
+    [
+      "14d",
+      "FluSight-baseline/missing_forecast",
+      816
+    ],
+    [
+      "14d",
+      "FluSight-ensemble/missing_forecast",
+      1020
+    ],
+    [
+      "14d",
+      "UMass-AR2/missing_forecast",
+      867
+    ],
+    [
+      "14d",
+      "ambiguous_release",
+      148
+    ],
+    [
+      "35d",
+      "FluSight-baseline/missing_forecast",
+      816
+    ],
+    [
+      "35d",
+      "FluSight-ensemble/missing_forecast",
+      1020
+    ],
+    [
+      "35d",
+      "UMass-AR2/missing_forecast",
+      867
+    ],
+    [
+      "35d",
+      "ambiguous_release",
+      60
+    ],
+    [
+      "56d",
+      "FluSight-baseline/missing_forecast",
+      816
+    ],
+    [
+      "56d",
+      "FluSight-ensemble/missing_forecast",
+      1020
+    ],
+    [
+      "56d",
+      "UMass-AR2/missing_forecast",
+      867
+    ],
+    [
+      "56d",
+      "ambiguous_release",
+      20
+    ],
+    [
+      "56d",
+      "right_censored",
+      153
+    ],
+    [
+      "first",
+      "FluSight-baseline/missing_forecast",
+      816
+    ],
+    [
+      "first",
+      "FluSight-ensemble/missing_forecast",
+      1020
+    ],
+    [
+      "first",
+      "UMass-AR2/missing_forecast",
+      867
+    ]
+  ],
+  "four_vintage_matched": 3511,
+  "largest_absolute_revision": 747,
+  "mean_paired_change_ensemble_minus_baseline": 1.238609153921063,
+  "median_absolute_revision": 5.0,
+  "numeric_revisions": 3024,
+  "planned_cases": 4896,
+  "primary_matched": 3795,
+  "publication_age_days_first_and_35": [
+    [
+      4,
+      4.0,
+      11
+    ],
+    [
+      25,
+      32.0,
+      32
+    ]
+  ],
+  "reference_week_block_intervals": {
+    "2": [
+      -1.4485261936094846,
+      3.254776513263346
+    ],
+    "4": [
+      -2.2128252034181126,
+      3.66584570975606
+    ],
+    "8": [
+      -2.6417792976171097,
+      3.7242118786238083
+    ]
+  },
+  "scores": [
+    {
+      "cases": 3795,
+      "coverage": [
+        0.2885375494071146,
+        0.6761528326745718,
+        0.8527009222661397
+      ],
+      "mean_signed_error": 7.189723320158103,
+      "mean_wis": 104.09980661052872,
+      "model": "FluSight-baseline",
+      "panel": "primary",
+      "vintage": "first"
+    },
+    {
+      "cases": 3795,
+      "coverage": [
+        0.46534914361001317,
+        0.7291172595520422,
+        0.8895915678524374
+      ],
+      "mean_signed_error": -10.421080368906456,
+      "mean_wis": 67.45627828378302,
+      "model": "FluSight-ensemble",
+      "panel": "primary",
+      "vintage": "first"
+    },
+    {
+      "cases": 3795,
+      "coverage": [
+        0.37707509881422924,
+        0.6361001317523056,
+        0.8044795783926219
+      ],
+      "mean_signed_error": -21.523780596249328,
+      "mean_wis": 88.15060377571957,
+      "model": "UMass-AR2",
+      "panel": "primary",
+      "vintage": "first"
+    },
+    {
+      "cases": 3795,
+      "coverage": [
+        0.29591567852437417,
+        0.6793148880105402,
+        0.8527009222661397
+      ],
+      "mean_signed_error": -16.663504611330698,
+      "mean_wis": 108.1884701838804,
+      "model": "FluSight-baseline",
+      "panel": "primary",
+      "vintage": "35d"
+    },
+    {
+      "cases": 3795,
+      "coverage": [
+        0.47009222661396577,
+        0.7296442687747036,
+        0.8814229249011858
+      ],
+      "mean_signed_error": -34.274308300395255,
+      "mean_wis": 72.78355101105575,
+      "model": "FluSight-ensemble",
+      "panel": "primary",
+      "vintage": "35d"
+    },
+    {
+      "cases": 3795,
+      "coverage": [
+        0.3862977602108037,
+        0.6342555994729908,
+        0.7899868247694335
+      ],
+      "mean_signed_error": -45.37700852773813,
+      "mean_wis": 96.10699532847838,
+      "model": "UMass-AR2",
+      "panel": "primary",
+      "vintage": "35d"
+    },
+    {
+      "cases": 3511,
+      "coverage": [
+        0.2691540871546568,
+        0.6755909997151809,
+        0.8550270578182854
+      ],
+      "mean_signed_error": -1.001424095699231,
+      "mean_wis": 104.21240015850805,
+      "model": "FluSight-baseline",
+      "panel": "four_vintage",
+      "vintage": "first"
+    },
+    {
+      "cases": 3511,
+      "coverage": [
+        0.45713471945314726,
+        0.7260039874679578,
+        0.8903446311592139
+      ],
+      "mean_signed_error": -17.869837653090286,
+      "mean_wis": 67.68282961623717,
+      "model": "FluSight-ensemble",
+      "panel": "four_vintage",
+      "vintage": "first"
+    },
+    {
+      "cases": 3511,
+      "coverage": [
+        0.3696952435203646,
+        0.6331529478780974,
+        0.801196240387354
+      ],
+      "mean_signed_error": -30.633849410310308,
+      "mean_wis": 88.50607738309931,
+      "model": "UMass-AR2",
+      "panel": "four_vintage",
+      "vintage": "first"
+    },
+    {
+      "cases": 3511,
+      "coverage": [
+        0.27655938479065795,
+        0.678724010253489,
+        0.8516092281401311
+      ],
+      "mean_signed_error": -19.444602677299915,
+      "mean_wis": 108.29353646304163,
+      "model": "FluSight-baseline",
+      "panel": "four_vintage",
+      "vintage": "14d"
+    },
+    {
+      "cases": 3511,
+      "coverage": [
+        0.45713471945314726,
+        0.7271432640273426,
+        0.8800911421247508
+      ],
+      "mean_signed_error": -36.31301623469097,
+      "mean_wis": 72.6323175609575,
+      "model": "FluSight-ensemble",
+      "panel": "four_vintage",
+      "vintage": "14d"
+    },
+    {
+      "cases": 3511,
+      "coverage": [
+        0.37282825405867276,
+        0.6285958416405583,
+        0.7886641982341214
+      ],
+      "mean_signed_error": -49.07702799191099,
+      "mean_wis": 95.60210871087482,
+      "model": "UMass-AR2",
+      "panel": "four_vintage",
+      "vintage": "14d"
+    },
+    {
+      "cases": 3511,
+      "coverage": [
+        0.27542010823127316,
+        0.6775847336941042,
+        0.8518940472799772
+      ],
+      "mean_signed_error": -24.763030475647962,
+      "mean_wis": 109.41677646650899,
+      "model": "FluSight-baseline",
+      "panel": "four_vintage",
+      "vintage": "35d"
+    },
+    {
+      "cases": 3511,
+      "coverage": [
+        0.45998291085160925,
+        0.7208772429507263,
+        0.8780974081458274
+      ],
+      "mean_signed_error": -41.63144403303902,
+      "mean_wis": 74.11081371589911,
+      "model": "FluSight-ensemble",
+      "panel": "four_vintage",
+      "vintage": "35d"
+    },
+    {
+      "cases": 3511,
+      "coverage": [
+        0.3751068071774423,
+        0.6260324693819425,
+        0.7849615494161207
+      ],
+      "mean_signed_error": -54.39545579025904,
+      "mean_wis": 97.44560744092094,
+      "model": "UMass-AR2",
+      "panel": "four_vintage",
+      "vintage": "35d"
+    },
+    {
+      "cases": 3511,
+      "coverage": [
+        0.27655938479065795,
+        0.6775847336941042,
+        0.8504699515807462
+      ],
+      "mean_signed_error": -26.47564796354315,
+      "mean_wis": 110.11172278429282,
+      "model": "FluSight-baseline",
+      "panel": "four_vintage",
+      "vintage": "56d"
+    },
+    {
+      "cases": 3511,
+      "coverage": [
+        0.45798917687268587,
+        0.7223013386499573,
+        0.8763884933067502
+      ],
+      "mean_signed_error": -43.344061520934204,
+      "mean_wis": 74.91030104144737,
+      "model": "FluSight-ensemble",
+      "panel": "four_vintage",
+      "vintage": "56d"
+    },
+    {
+      "cases": 3511,
+      "coverage": [
+        0.3745371688977499,
+        0.6254628311022501,
+        0.7829678154371974
+      ],
+      "mean_signed_error": -56.10807327815423,
+      "mean_wis": 98.383754995959,
+      "model": "UMass-AR2",
+      "panel": "four_vintage",
+      "vintage": "56d"
+    }
+  ],
+  "state_horizon_at_least_8": {
+    "same_winner": 204
+  },
+  "state_horizon_total": 204
+}

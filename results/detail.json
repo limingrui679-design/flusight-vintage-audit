@@ -1,0 +1,313 @@
+{
+  "case_flips_by_horizon": {
+    "0": {
+      "same_winner": 835,
+      "to_baseline": 88,
+      "to_ensemble": 46
+    },
+    "1": {
+      "same_winner": 903,
+      "tie_in_either": 1,
+      "to_baseline": 50,
+      "to_ensemble": 15
+    },
+    "2": {
+      "same_winner": 913,
+      "to_baseline": 34,
+      "to_ensemble": 7
+    },
+    "3": {
+      "same_winner": 872,
+      "to_baseline": 29,
+      "to_ensemble": 2
+    }
+  },
+  "distinct_revised": 947,
+  "distinct_state_target_weeks": 1209,
+  "equally_weighted_state_horizon_wis_ratio": {
+    "FluSight-baseline": {
+      "day35": 1.0,
+      "first": 1.0
+    },
+    "FluSight-ensemble": {
+      "day35": 0.7243117456358599,
+      "first": 0.6987849483965954
+    },
+    "UMass-AR2": {
+      "day35": 0.948339301940811,
+      "first": 0.8932574273725987
+    }
+  },
+  "largest_case_reversal": {
+    "counts": [
+      972,
+      1531
+    ],
+    "ending": "2026-01-24",
+    "first_margin": -154.88434782599998,
+    "horizon": 0,
+    "location": "12",
+    "mature_margin": 64.246086956,
+    "reference": "2026-01-24",
+    "score_shift": 219.13043478199998,
+    "winner_change": "to_baseline"
+  },
+  "state_horizon_pair_reversals": [
+    [
+      "01",
+      0,
+      "FluSight-baseline",
+      "UMass-AR2",
+      2.409276,
+      -2.346489
+    ],
+    [
+      "01",
+      1,
+      "FluSight-baseline",
+      "UMass-AR2",
+      3.418499,
+      -0.193721
+    ],
+    [
+      "06",
+      0,
+      "FluSight-baseline",
+      "UMass-AR2",
+      10.316063,
+      -31.752692
+    ],
+    [
+      "11",
+      0,
+      "FluSight-baseline",
+      "UMass-AR2",
+      0.712005,
+      -0.32944
+    ],
+    [
+      "12",
+      0,
+      "FluSight-baseline",
+      "UMass-AR2",
+      40.475909,
+      -9.192528
+    ],
+    [
+      "13",
+      0,
+      "FluSight-baseline",
+      "UMass-AR2",
+      4.277895,
+      -2.273036
+    ],
+    [
+      "15",
+      0,
+      "FluSight-baseline",
+      "UMass-AR2",
+      0.059909,
+      -0.020619
+    ],
+    [
+      "16",
+      0,
+      "FluSight-baseline",
+      "UMass-AR2",
+      0.469877,
+      -1.862094
+    ],
+    [
+      "18",
+      2,
+      "FluSight-baseline",
+      "UMass-AR2",
+      0.44784,
+      -1.711515
+    ],
+    [
+      "19",
+      0,
+      "FluSight-baseline",
+      "UMass-AR2",
+      0.688403,
+      -3.174812
+    ],
+    [
+      "19",
+      1,
+      "FluSight-baseline",
+      "UMass-AR2",
+      1.043008,
+      -3.189765
+    ],
+    [
+      "21",
+      0,
+      "FluSight-baseline",
+      "UMass-AR2",
+      6.438926,
+      -2.882268
+    ],
+    [
+      "21",
+      1,
+      "FluSight-baseline",
+      "UMass-AR2",
+      7.376489,
+      -0.934262
+    ],
+    [
+      "22",
+      0,
+      "FluSight-baseline",
+      "UMass-AR2",
+      0.351564,
+      -2.187258
+    ],
+    [
+      "23",
+      0,
+      "FluSight-baseline",
+      "UMass-AR2",
+      0.067575,
+      -0.971625
+    ],
+    [
+      "29",
+      1,
+      "FluSight-baseline",
+      "UMass-AR2",
+      0.424907,
+      -8.966455
+    ],
+    [
+      "31",
+      0,
+      "FluSight-baseline",
+      "UMass-AR2",
+      0.537416,
+      -0.981183
+    ],
+    [
+      "32",
+      0,
+      "FluSight-baseline",
+      "UMass-AR2",
+      0.755369,
+      -1.782038
+    ],
+    [
+      "32",
+      1,
+      "FluSight-baseline",
+      "UMass-AR2",
+      1.152833,
+      -0.405274
+    ],
+    [
+      "35",
+      0,
+      "FluSight-baseline",
+      "UMass-AR2",
+      0.888469,
+      -0.320274
+    ],
+    [
+      "41",
+      0,
+      "FluSight-baseline",
+      "UMass-AR2",
+      9.448029,
+      -4.892508
+    ],
+    [
+      "41",
+      0,
+      "FluSight-ensemble",
+      "UMass-AR2",
+      1.913864,
+      -9.547954
+    ],
+    [
+      "41",
+      2,
+      "FluSight-ensemble",
+      "UMass-AR2",
+      0.123391,
+      -4.233379
+    ],
+    [
+      "46",
+      0,
+      "FluSight-baseline",
+      "UMass-AR2",
+      -0.105871,
+      0.254857
+    ],
+    [
+      "46",
+      1,
+      "FluSight-baseline",
+      "UMass-AR2",
+      0.349007,
+      -0.359328
+    ],
+    [
+      "46",
+      2,
+      "FluSight-baseline",
+      "UMass-AR2",
+      0.379741,
+      -0.555032
+    ],
+    [
+      "47",
+      0,
+      "FluSight-baseline",
+      "UMass-AR2",
+      4.983656,
+      -0.28066
+    ],
+    [
+      "49",
+      1,
+      "FluSight-baseline",
+      "UMass-AR2",
+      -0.193508,
+      0.032982
+    ],
+    [
+      "50",
+      0,
+      "FluSight-baseline",
+      "UMass-AR2",
+      0.384315,
+      -0.267811
+    ],
+    [
+      "50",
+      0,
+      "FluSight-ensemble",
+      "UMass-AR2",
+      0.082072,
+      -0.359527
+    ],
+    [
+      "54",
+      0,
+      "FluSight-baseline",
+      "UMass-AR2",
+      3.589684,
+      -3.268213
+    ],
+    [
+      "54",
+      3,
+      "FluSight-baseline",
+      "UMass-AR2",
+      0.962075,
+      -1.352999
+    ]
+  ]
+}

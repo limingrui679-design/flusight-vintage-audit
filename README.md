@@ -1,0 +1,35 @@
+# FluSight Vintage Audit
+
+A score can change after a forecast has been issued because the underlying hospital admission count is revised. This project freezes the forecasts available on each reference date, then evaluates the **same** distributions against the first archived count and the count available five weeks after the target week ended.
+
+**271 of 3,795 matched cases (7.1%) switched winners** between the CDC hub ensemble and its public baseline. Of those, 201 switched to the baseline and 70 to the ensemble. Across the 204 state-by-horizon groups, the ensemble-versus-baseline ordering of **mean** WIS remained the same. The third model mattered: among all three pairs, 32 state-by-horizon comparisons reversed, 29 involving the baseline and UMass-AR2 and three involving UMass-AR2 and the ensemble.
+
+![Share of matched cases changing winner at each horizon, with numerically labelled bars](results/winner-changes.png)
+
+## A forecast that changed rank
+
+For Florida's week ending 24 January 2026, the first hub count was 972, published on 28 January. At that value the ensemble scored 237.59 and the baseline 392.47. By 25 February the count was 1,531: the baseline scored 24.34 and the ensemble 88.59. **Lower WIS is better.** Both sets of forecast quantiles stayed the same. Run the example with:
+
+```sh
+python -m pip install -r requirements.txt
+python -m forecast_vintages --reference 2026-01-24 --state 12 --horizon 0
+make verify
+make reproduce
+```
+
+## Pooled forecast scores
+
+| Model | Mean WIS, first | Mean WIS, five-week cutoff | Empirical 95% coverage, first | Empirical 95% coverage, five-week cutoff |
+|---|---:|---:|---:|---:|
+| FluSight baseline | 104.10 | 108.19 | 85.3% | 85.3% |
+| FluSight ensemble | 67.46 | 72.78 | 89.0% | 88.1% |
+| UMass-AR2 | 88.15 | 96.11 | 80.4% | 79.0% |
+
+Each case is an issue week × state/DC × horizon. The 3,795 primary cases represent **1,209 distinct state/target weeks**, of which **947** had a different admission count at the five-week cutoff. Of the 4,896 planned cells, some have missing forecast submissions or conflicting counts within an archived release. Every cell, including exclusions, has an entry in the [availability ledger](results/availability.csv.gz).
+
+## Reproduce and inspect
+
+- [Study protocol](PROTOCOL.md), [decision memo](REPORTING_MEMO.md), [source definitions and attributions](data/README.md) and [acceptance criteria](QUALITY.md)
+- [All 44,958 probabilistic scorecards](results/scorecards.csv.gz), [state-by-horizon rankings](results/state-horizon.csv) and [comparison of initial and revised scores](results/detail.json)
+- [Calibration and block-bootstrap intervals](results/summary.json) and [source file hashes](data/sources.json)
+- `make sources` rebuilds the compact inputs from the immutable CDC archives. `make reproduce` recomputes the full comparison from those inputs without a network connection. The published [1,405-commit first-parent chain](data/first-parent.csv.gz) identifies the default-branch tree visible at each of the 24 cutoffs. `python -m tools.history --repo /path/to/FluSight-forecast-hub` checks it against a local Git clone covering the season.

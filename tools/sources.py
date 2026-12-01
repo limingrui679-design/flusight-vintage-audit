@@ -6,12 +6,10 @@ import csv
 import gzip
 import hashlib
 import json
-import shutil
 import subprocess
 import time
 from datetime import timedelta
 from pathlib import Path
-from urllib.parse import urlencode
 
 from forecast_vintages.design import (
     DATES,
@@ -25,6 +23,7 @@ from forecast_vintages.design import (
     TRUTH_BLOB,
     UPSTREAM,
 )
+from tools.history import resolve
 
 
 def download(url, path, *, optional=False):
@@ -60,33 +59,9 @@ def download(url, path, *, optional=False):
     raise OSError(f"retrieval failed for {url} ({run.returncode}; HTTP {run.stdout})")
 
 
-def weekly_commit(day, cache):
-    key = day.isoformat()
-    saved = cache / f"commit-{key}.json"
-    if not saved.exists():
-        query = urlencode({"sha": "main", "until": key + "T23:59:59Z", "per_page": 1})
-        route = f"repos/{UPSTREAM}/commits?{query}"
-        if shutil.which("gh"):
-            for i in range(4):
-                result = subprocess.run(
-                    ["gh", "api", route], check=False, capture_output=True
-                )
-                if result.returncode == 0:
-                    saved.write_bytes(result.stdout)
-                    break
-                time.sleep(1 + i)
-        if not saved.exists():
-            download("https://api.github.com/" + route, saved)
-    record = json.loads(saved.read_text())[0]
-    stamp = record["commit"]["committer"]["date"]
-    if stamp > key + "T23:59:59Z":
-        raise ValueError("commit arrived after forecast cutoff")
-    return key, {"sha": record["sha"], "commit_time": stamp}
-
-
 def acquire(rev, suffix, cache, name, old=None, optional=False):
     url = f"https://raw.githubusercontent.com/{UPSTREAM}/{rev}/{suffix}"
-    path = cache / name
+    path = cache / rev / name
     if old and old["url"] != url:
         raise ValueError("source path drift")
     if not path.exists() and not download(url, path, optional=optional):
@@ -124,15 +99,11 @@ def build(cache, out, record):
     out.mkdir(parents=True, exist_ok=True)
     cache.mkdir(parents=True, exist_ok=True)
     mfile = ROOT / "data/sources.json"
-    if record and mfile.exists():
+    if record and (out / "sources.json").exists():
         raise ValueError("source manifest already exists")
     existing = {} if record else json.loads(mfile.read_text())
     with concurrent.futures.ThreadPoolExecutor(6) as pool:
-        snapshots = (
-            dict(pool.map(lambda d: weekly_commit(d, cache), DATES))
-            if record
-            else existing["weekly_snapshots"]
-        )
+        snapshots = resolve(ROOT / "data/first-parent.csv.gz")
         jobs = [(REV, "target-data/time-series.csv", "time-series.csv", False)]
         for day in DATES:
             key = day.isoformat()
@@ -168,7 +139,7 @@ def build(cache, out, record):
             name = f"{day}-{model}.csv"
             if files[name].get("absent"):
                 continue
-            with (cache / name).open() as f:
+            with (cache / snapshots[str(day)]["sha"] / name).open() as f:
                 for r in csv.DictReader(f):
                     if (
                         r["target"] != TARGET
@@ -212,7 +183,7 @@ def build(cache, out, record):
     )
     vintages = []
     names = {}
-    with (cache / "time-series.csv").open() as f:
+    with (cache / REV / "time-series.csv").open() as f:
         for r in csv.DictReader(f):
             end = r["target_end_date"]
             if (
