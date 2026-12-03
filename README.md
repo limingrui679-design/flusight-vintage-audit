@@ -29,6 +29,12 @@ make reproduce
 
 Each case is an issue week × state/DC × horizon. The 3,795 primary cases represent **1,209 distinct state/target weeks**, of which **947** had a different admission count at the five-week cutoff. Of the 4,896 planned cells, some have missing forecast submissions or conflicting counts within an archived release. Every cell, including exclusions, has an entry in the [availability ledger](results/availability.csv.gz).
 
+## How many admissions separate the two forecasts?
+
+For each matched state, forecast date and horizon, the audit computes the smallest upward or downward revision to the first reported admission count that would strictly reverse the ensemble–baseline WIS ordering. It checks the integer intervals between the models’ quantile knots, including cases with multiple crossings. Brute-force integer scoring independently tests the calculation.
+
+Among 3,795 matched comparisons, a one-admission change in at least one direction could reverse 76 first-release rankings. A change of at most five could reverse 418. By day 35 there were 271 observed strict reversals, including 134 at the zero-week horizon. Every observed reversal reached the calculated threshold in its direction. [By-horizon results](comparisons/revision-thresholds.csv) · [Threshold algorithm](forecast_vintages/fragility.py)
+
 ## Reproduce and inspect
 
 - [Study protocol](PROTOCOL.md), [decision memo](REPORTING_MEMO.md), [source definitions and attributions](data/README.md) and [acceptance criteria](QUALITY.md)
