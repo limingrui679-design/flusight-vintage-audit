@@ -13,3 +13,8 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install -r comparisons/requirements.txt
       - run: python -m comparisons.check
+      - name: Find the smallest reporting revision that changes the forecast winner
+        run: |
+          python -m unittest comparisons.test_fragility
+          python -m comparisons.revision_thresholds > "$RUNNER_TEMP/comparison.csv"
+          diff -u comparisons/revision-thresholds.csv "$RUNNER_TEMP/comparison.csv"

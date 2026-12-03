@@ -1,0 +1,5 @@
+horizon_weeks,matched_pairs,first_ties,reversible_within_1,reversible_within_5,no_nonnegative_reversal,actual_day35_strict_reversals
+0,969,0,44,182,0,134
+1,969,0,14,99,0,65
+2,954,0,8,77,0,41
+3,903,0,10,60,0,31
