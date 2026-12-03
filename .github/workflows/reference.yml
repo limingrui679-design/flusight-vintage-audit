@@ -18,3 +18,7 @@ jobs:
           python -m unittest comparisons.test_fragility
           python -m comparisons.revision_thresholds > "$RUNNER_TEMP/comparison.csv"
           diff -u comparisons/revision-thresholds.csv "$RUNNER_TEMP/comparison.csv"
+      - name: Pair eligibility and outcome publication
+        run: |
+          python -m comparisons.pair_eligibility > "$RUNNER_TEMP/secondary.csv"
+          diff -u comparisons/pair-eligibility.csv "$RUNNER_TEMP/secondary.csv"

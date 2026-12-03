@@ -103,9 +103,17 @@ class Releases:
 
     def lookup(self, loc, end, vintage):
         history = self.records.get((loc, end), [])
+        # The protocol starts with the first publication after the target week ends.
+        stamps = [d for d, _ in history]
+        eligible_from = bisect_right(stamps, end)
         if vintage == "first":
             entry = next(
-                ((d, v) for d, v in history if any(y is not None for y in v)), None
+                (
+                    (d, v)
+                    for d, v in history[eligible_from:]
+                    if any(y is not None for y in v)
+                ),
+                None,
             )
         else:
             if vintage not in VINTAGES:
@@ -115,8 +123,8 @@ class Releases:
             ).isoformat()
             if cutoff > self.latest:
                 return None, None, "right_censored"
-            pos = bisect_right([d for d, _ in history], cutoff)
-            entry = history[pos - 1] if pos else None
+            pos = bisect_right(stamps, cutoff)
+            entry = history[pos - 1] if pos > eligible_from else None
         if entry is None:
             return None, None, "no_report"
         d, values = entry
