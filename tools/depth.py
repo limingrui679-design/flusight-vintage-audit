@@ -66,7 +66,7 @@ def report(out):
         for left, right in combinations(MODELS, 2):
             a = float(r["first_" + left]) - float(r["first_" + right])
             b = float(r["day35_" + left]) - float(r["day35_" + right])
-            if a * b < -1.0e-8:
+            if classify(a, b) in ("to_baseline", "to_ensemble"):
                 changes.append(
                     [
                         r["location"],

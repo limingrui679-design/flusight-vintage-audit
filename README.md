@@ -8,6 +8,8 @@ A score can change after a forecast has been issued because the underlying hospi
 
 ![Share of matched cases changing winner at each horizon, with numerically labelled bars](results/winner-changes.png)
 
+The registered comparison requires all three model submissions to be available. Restricting eligibility to the ensemble and baseline adds 51 cases at the three-week horizon. Two of those switch to the baseline when the outcome matures. Across the four horizons, there are 273 strict reversals in 3,846 pair-eligible cases, compared with 271 in the original 3,795. The cutoff now enforces a publication date strictly after the target week. All 28,712 rows in the frozen release extract already meet that rule. [Pair eligibility and outcome publication](comparisons/pair-eligibility.csv)
+
 ## A forecast that changed rank
 
 For Florida's week ending 24 January 2026, the first hub count was 972, published on 28 January. At that value the ensemble scored 237.59 and the baseline 392.47. By 25 February the count was 1,531: the baseline scored 24.34 and the ensemble 88.59. **Lower WIS is better.** Both sets of forecast quantiles stayed the same. Run the example with:

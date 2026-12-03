@@ -28,3 +28,27 @@ class ReversalTest(unittest.TestCase):
                     min((y - origin for y in flips if y > origin), default=None),
                 )
                 self.assertEqual(reversal_distances(first, second, origin), expected)
+
+
+class PostTargetReleaseTest(unittest.TestCase):
+    def test_preliminary_and_same_day_counts_cannot_enter_a_post_week_score(self):
+        from forecast_vintages.audit import Releases
+
+        end = "2026-01-10"
+        releases = Releases(
+            {
+                ("01", end): {
+                    "2026-01-08": {20},
+                    end: {21},
+                    "2026-01-26": {25},
+                    "2026-03-20": {26},
+                }
+            }
+        )
+        self.assertEqual(
+            releases.lookup("01", end, "first"), ("2026-01-26", 25, "available")
+        )
+        self.assertEqual(releases.lookup("01", end, "14d")[2], "no_report")
+        self.assertEqual(
+            releases.lookup("01", end, "35d"), ("2026-01-26", 25, "available")
+        )

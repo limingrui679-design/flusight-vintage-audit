@@ -25,3 +25,7 @@ Rebuild the [published results](revision-thresholds.csv) from the repository roo
 ```sh
 python -m comparisons.revision_thresholds
 ```
+
+### Pair eligibility and outcome publication
+
+The registered comparison requires all three model submissions to be available. Restricting eligibility to the ensemble and baseline adds 51 cases at the three-week horizon. Two of those switch to the baseline when the outcome matures. Across the four horizons, there are 273 strict reversals in 3,846 pair-eligible cases, compared with 271 in the original 3,795. The cutoff now enforces a publication date strictly after the target week. All 28,712 rows in the frozen release extract already meet that rule. [Measured table](pair-eligibility.csv) · [Reproduction code](pair_eligibility.py)

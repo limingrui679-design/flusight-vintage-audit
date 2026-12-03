@@ -1,0 +1,13 @@
+horizon_weeks,eligibility,cases,to_baseline,to_ensemble,tie_in_either,strict_reversal_pct
+0,all_three,969,88,46,0,13.829
+0,pair_available,969,88,46,0,13.829
+0,third_missing,0,0,0,0,
+1,all_three,969,50,15,1,6.708
+1,pair_available,969,50,15,1,6.708
+1,third_missing,0,0,0,0,
+2,all_three,954,34,7,0,4.298
+2,pair_available,954,34,7,0,4.298
+2,third_missing,0,0,0,0,
+3,all_three,903,29,2,0,3.433
+3,pair_available,954,31,2,0,3.459
+3,third_missing,51,2,0,0,3.922
