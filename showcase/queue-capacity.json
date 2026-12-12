@@ -1,0 +1,94 @@
+{
+  "rows": [
+    {
+      "rule": "Pooled revisions",
+      "budget": 10,
+      "slots": 240,
+      "caught": 66,
+      "random": 18.823,
+      "batches": 15,
+      "missed": 126,
+      "capture": 34.375
+    },
+    {
+      "rule": "Pooled revisions",
+      "budget": 25,
+      "slots": 609,
+      "caught": 110,
+      "random": 47.575,
+      "batches": 15,
+      "missed": 82,
+      "capture": 57.292
+    },
+    {
+      "rule": "Pooled revisions",
+      "budget": 40,
+      "slots": 971,
+      "caught": 150,
+      "random": 76.082,
+      "batches": 15,
+      "missed": 42,
+      "capture": 78.125
+    },
+    {
+      "rule": "Smallest crossing",
+      "budget": 10,
+      "slots": 240,
+      "caught": 54,
+      "random": 18.823,
+      "batches": 15,
+      "missed": 138,
+      "capture": 28.125
+    },
+    {
+      "rule": "Smallest crossing",
+      "budget": 25,
+      "slots": 609,
+      "caught": 93,
+      "random": 47.575,
+      "batches": 15,
+      "missed": 99,
+      "capture": 48.438
+    },
+    {
+      "rule": "Smallest crossing",
+      "budget": 40,
+      "slots": 971,
+      "caught": 124,
+      "random": 76.082,
+      "batches": 15,
+      "missed": 68,
+      "capture": 64.583
+    },
+    {
+      "rule": "State revisions",
+      "budget": 10,
+      "slots": 240,
+      "caught": 80,
+      "random": 18.823,
+      "batches": 15,
+      "missed": 112,
+      "capture": 41.667
+    },
+    {
+      "rule": "State revisions",
+      "budget": 25,
+      "slots": 609,
+      "caught": 134,
+      "random": 47.575,
+      "batches": 15,
+      "missed": 58,
+      "capture": 69.792
+    },
+    {
+      "rule": "State revisions",
+      "budget": 40,
+      "slots": 971,
+      "caught": 158,
+      "random": 76.082,
+      "batches": 15,
+      "missed": 34,
+      "capture": 82.292
+    }
+  ]
+}

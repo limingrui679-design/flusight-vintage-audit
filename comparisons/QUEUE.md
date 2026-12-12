@@ -1,0 +1,7 @@
+# Review a fixed number of provisional forecast rankings
+
+[Compare queues](https://limingrui679-design.github.io/flusight-vintage-audit/queue.html) · [All 2,448 decisions (compressed CSV)](queue-cases.csv.gz) · [Score and rank reconstruction](capacity.py)
+
+Across the final 12 forecast issue weeks, group the 2,448 state, horizon and issue combinations by the calendar date their first usable count was released. This gives 15 decision batches. Give each method floor(capacity × batch size) slots on each date. Recompute both models’ WIS at the first count plus each previously observed signed revision, flooring counts at zero. Rank by the historical fraction of strict reversals. State history falls back to the national pool before six local observations mature. The comparison orders cases by the smallest possible count change that can reverse the ranking. All methods use issue, state and horizon as a deterministic tie break. Decisions based on settling revisions use only targets whose 35-day cutoff precedes the current release date.
+
+With a 25% budget, each method received 609 slots. State history captured 134 of 192 strict ranking reversals, pooled history captured 110, and distance alone captured 93. Random review with the same per-date budgets would capture 47.58 in expectation. Counts of decisions include multiple horizons and weeks from one season. These revisits concern provisional forecast reporting. Run `python -m comparisons.capacity --check` to rebuild the case-level rankings and public comparison.

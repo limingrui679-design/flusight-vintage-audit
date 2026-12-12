@@ -6,6 +6,8 @@ Which provisional forecast scores should an editor revisit as reported hospital 
 
 [![Held-out review frontier comparing three historical revision cutoffs for state and national rules. At the state 75th percentile the editor flags 33.9% of cases and captures 65.1% of later strict reversals.](comparisons/publication.png)](https://limingrui679-design.github.io/flusight-vintage-audit/)
 
+[Compare review priorities at equal daily staffing](https://limingrui679-design.github.io/flusight-vintage-audit/queue.html) · [2,448 case-level rankings](comparisons/QUEUE.md)
+
 ## The trade-off over the final 12 issue weeks
 
 | Rule | Cases sent for review | Later reversals captured | Reversals among provisional publications |

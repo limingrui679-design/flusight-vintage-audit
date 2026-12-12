@@ -26,3 +26,4 @@ jobs:
         run: |
           python -m unittest comparisons.test_publication
           python -m comparisons.publication
+          python -m comparisons.capacity --check

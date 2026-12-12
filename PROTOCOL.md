@@ -9,3 +9,7 @@ Compute the equally weighted mean of twice the quantile losses (WIS) on the hub 
 Provide a case-replay command and a public decision note explaining when to publish a provisional score and when to revisit it. Prospective disease prediction is outside the scope of this retrospective evaluation.
 
 Source inspection before scoring found that one as-of date can contain multiple entries for the same state and target week. Collapse identical values, flag conflicting values as ambiguous, and exclude a comparison if its selected release is ambiguous. Also flag a cutoff after the archive's last release as right-censored. Keep the actual selected publication date for every comparison.
+
+## Equal-capacity editorial review
+
+Group eligible first publication decisions by their first observation date, including all verification horizons available that day. Assign exactly the same floor of 10%, 25% or 40% of each available batch to every policy. Rank using the strict score crossing distance alone, the fraction of prior signed U.S. revisions that would reverse the current forecast ordering, or the corresponding state-specific fraction (pool when fewer than six local targets have matured). Freeze the 35-day revisions before the batch date. Ties use the public issue-date, state and horizon IDs. The 12 held-out issue weeks are unchanged. Report captured reversals and a fractional random-review expectation conditional on each actual batch. The scores are empirical replay estimates, not calibrated probabilities.
