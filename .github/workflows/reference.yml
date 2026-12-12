@@ -22,3 +22,7 @@ jobs:
         run: |
           python -m comparisons.pair_eligibility > "$RUNNER_TEMP/secondary.csv"
           diff -u comparisons/pair-eligibility.csv "$RUNNER_TEMP/secondary.csv"
+      - name: Chronological score-publication replay
+        run: |
+          python -m unittest comparisons.test_publication
+          python -m comparisons.publication
