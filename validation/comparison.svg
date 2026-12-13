@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 382" role="img" aria-labelledby="title desc">
+<title id="title">Rank reversals found · 25% budget</title><desc id="desc">Reversals captured out of 192. Nearest crossing 71, Largest single 95, Sum pooled 76, Sum state 89, Perfect hindsight 162</desc>
+<rect width="100%" height="100%" rx="14" fill="#f5f7f4"/><g font-family="Arial, sans-serif" fill="#172f3a">
+<text x="28" y="43" font-size="26" font-weight="bold">Rank reversals found</text><text x="28" y="78" font-size="20">25% budget · Reversals captured out of 192</text>
+<text x="28" y="129" font-size="20">Nearest crossing</text><rect x="261" y="111" width="488" height="20" fill="#dde5e3"/><rect x="261.00" y="111" width="180.46" height="20" fill="#195887"/><path d="M261.00 106v30" stroke="#263f49"/><text x="865" y="129" text-anchor="end" font-size="21" font-weight="bold">71</text>
+<text x="28" y="179" font-size="20">Largest single</text><rect x="261" y="161" width="488" height="20" fill="#dde5e3"/><rect x="261.00" y="161" width="241.46" height="20" fill="#195887"/><path d="M261.00 156v30" stroke="#263f49"/><text x="865" y="179" text-anchor="end" font-size="21" font-weight="bold">95</text>
+<text x="28" y="229" font-size="20">Sum pooled</text><rect x="261" y="211" width="488" height="20" fill="#dde5e3"/><rect x="261.00" y="211" width="193.17" height="20" fill="#195887"/><path d="M261.00 206v30" stroke="#263f49"/><text x="865" y="229" text-anchor="end" font-size="21" font-weight="bold">76</text>
+<text x="28" y="279" font-size="20">Sum state</text><rect x="261" y="261" width="488" height="20" fill="#dde5e3"/><rect x="261.00" y="261" width="226.21" height="20" fill="#195887"/><path d="M261.00 256v30" stroke="#263f49"/><text x="865" y="279" text-anchor="end" font-size="21" font-weight="bold">89</text>
+<text x="28" y="329" font-size="20">Perfect hindsight</text><rect x="261" y="311" width="488" height="20" fill="#dde5e3"/><rect x="261.00" y="311" width="411.75" height="20" fill="#195887"/><path d="M261.00 306v30" stroke="#263f49"/><text x="865" y="329" text-anchor="end" font-size="21" font-weight="bold">162</text>
+</g></svg>

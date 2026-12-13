@@ -8,6 +8,10 @@ Which provisional forecast scores should an editor revisit as reported hospital 
 
 [Compare review priorities at equal daily staffing](https://limingrui679-design.github.io/flusight-vintage-audit/queue.html) · [2,448 case-level rankings](comparisons/QUEUE.md)
 
+**[Group shared records ↗](https://limingrui679-design.github.io/flusight-vintage-audit/stress.html)** · 15 release dates · 192 reversals · 143 affected records
+
+Grouping 2,448 provisional rankings by the state and week they share leaves 765 records to check. With 181 slots, the largest individual risk catches 95 reversals. Adding risks within a record catches 89. [Methods and results](validation/README.md)
+
 ## The trade-off over the final 12 issue weeks
 
 | Rule | Cases sent for review | Later reversals captured | Reversals among provisional publications |
