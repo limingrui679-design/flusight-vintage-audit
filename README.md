@@ -12,6 +12,10 @@ Which provisional forecast scores should an editor revisit as reported hospital 
 
 Grouping 2,448 provisional rankings by the state and week they share leaves 765 records to check. With 181 slots, the largest individual risk catches 95 reversals. Adding risks within a record catches 89. [Methods and results](validation/README.md)
 
+**[Compare three seasons ↗](https://limingrui679-design.github.io/flusight-vintage-audit/transfer.html)** · 3 seasons · 6,987 paired rankings · 51 jurisdictions
+
+At a 25% review budget, the largest single risk catches 95 of 192 ranking reversals in 2025–26. The nearest crossing does better in 2023–24, catching 11 of just 16. [Methods and results](transfer/README.md)
+
 ## The trade-off over the final 12 issue weeks
 
 | Rule | Cases sent for review | Later reversals captured | Reversals among provisional publications |
